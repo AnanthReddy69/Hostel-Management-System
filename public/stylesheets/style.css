@@ -1,0 +1,32 @@
+@import url("//fonts.googleapis.com/css?family=Lobster|Cabin:400,700");
+
+body {
+    background-color: #108a93;
+    color: white;
+    font-family: 'Cabin', sans-serif;
+    padding: 10px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lobster', cursive;
+}
+
+h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    overflow-wrap: break-word;
+}
+
+p {
+    font-family: 'Cabin', sans-serif;
+    color: white;
+}
+
+legend {
+    font-family: 'Lobster', cursive;
+}
+
+a {
+    color: white;
+}

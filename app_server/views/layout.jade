@@ -1,0 +1,22 @@
+
+doctype html
+html
+  head
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+
+    title= typeof title !== 'undefined' ? title : 'Hostel Management System'
+
+    // Bootstrap CSS
+    link(rel='stylesheet', href='/stylesheets/bootstrap.min.css')
+
+    // Font Awesome CSS
+    link(rel='stylesheet', href='/stylesheets/all.css')
+
+    // Custom CSS
+    link(rel='stylesheet', href='/stylesheets/style.css')
+
+  body
+    block content
+
+    // Bootstrap JavaScript
+    script(src='/javascripts/bootstrap.bundle.min.js')
